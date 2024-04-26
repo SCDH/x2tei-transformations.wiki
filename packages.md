@@ -37,7 +37,7 @@ with an other one. This makes packages much more flexible than the old
 In Saxon, you have two options to provide a package location to the
 XSLT processor:
 
-1. the `-lib:PACKAGE.xsl` command line option
+1. the `-lib:FILENAME.xsl` command line option
    - example:
    ```
    target/bin/xslt.sh -lib:target/dependencies/x2tei-transformations/xsl/pagexml/pagecontent2tei.xsl -xsl:xsl/tei/pagexml2tei.xsl -s:test/samples/121030/121030_page/121030_01.xml
@@ -46,9 +46,9 @@ XSLT processor:
    [`xsltPackages`](https://www.saxonica.com/documentation12/index.html#!configuration/configuration-file/config-xsltPackages)
    section in a Saxon [configuration file](https://www.saxonica.com/documentation12/index.html#!configuration/configuration-file)
    - example:
-  ```
-  target/bin/xslt.sh -config:saxon.xml -xsl:xsl/tei/pagexml2tei.xsl -s:test/samples/121030/121030_page/121030_01.xml
-  ```
+   ```
+   target/bin/xslt.sh -config:saxon.xml -xsl:xsl/tei/pagexml2tei.xsl -s:test/samples/121030/121030_page/121030_01.xml
+   ```
    - on the command line, the configuration file can be provided to
      the Saxon XSLT processor with the `-config:FILE` command line
      option.
