@@ -62,7 +62,9 @@ You can define a Saxon configuration file in your XSLT project, so
 that your Oxygen knows the upstream packages you use. Go to
 **Options** -> **Preferences** -> **XML** -> **XSLT/XQuery** ->
 **XSLT** -> **Saxon** -> **Saxon-HE/PE/EE** and use the
-**Configuration file** option to set up a config file.
+**Configuration file** option to set up a config file. 
+
+BTW: It's a good idea to have an oxygen project and to store this in **Project Options**, like in the screenshot. Also note the use of the [editor variable](https://www.oxygenxml.com/doc/versions/26.0/ug-editor/topics/editor-variables.html) `${pdu}`, which expands to the directory URL (`file:` scheme) of the currently opened project. 
 
 ![oxygen-saxon-config](uploads/5b0e4e522c17b52caffbde8b48d81aed/oxygen-saxon-config.png)
 
