@@ -66,4 +66,5 @@ see usage notes of package named https://scdh.zivgitlabpages.uni-muenster.de/tei
 </xsl:package>
 ```
 
-See also the general notes on [packages](packages).
+# See also 
+- general notes on [packages](packages).
