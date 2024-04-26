@@ -45,13 +45,13 @@ XSLT processor:
 1. the
    [`xsltPackages`](https://www.saxonica.com/documentation12/index.html#!configuration/configuration-file/config-xsltPackages)
    section in a Saxon [configuration file](https://www.saxonica.com/documentation12/index.html#!configuration/configuration-file)
+   - on the command line, the configuration file can be provided to
+     the Saxon XSLT processor with the `-config:FILE` command line
+     option.
    - example:
    ```
    target/bin/xslt.sh -config:saxon.xml -xsl:xsl/tei/pagexml2tei.xsl -s:test/samples/121030/121030_page/121030_01.xml
    ```
-   - on the command line, the configuration file can be provided to
-     the Saxon XSLT processor with the `-config:FILE` command line
-     option.
 
 This *x 2 TEI Transformations* project and its distributions in build
 artifacts provides a Saxon configuration file.
