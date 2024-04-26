@@ -64,7 +64,7 @@ that your Oxygen knows the upstream packages you use. Go to
 **XSLT** -> **Saxon** -> **Saxon-HE/PE/EE** and use the
 **Configuration file** option to set up a config file.
 
-
+![oxygen-saxon-config](uploads/5b0e4e522c17b52caffbde8b48d81aed/oxygen-saxon-config.png)
 
 The resulting entry in your XPR file looks like this:
 
